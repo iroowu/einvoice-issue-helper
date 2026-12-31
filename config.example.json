@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "seller_name": "晨光顧問有限公司",
+  "seller_ban": "00000000",
+  "login_account": "00000000",
+  "password_hint": "密碼管理員裡的「電子發票平台」那一筆",
+  "archive_dir": "~/Documents/發票/開出去的",
+  "common_items": ["顧問服務費", "講座服務費"],
+  "record_note": "開完在「發票紀錄」試算表最下面加一列：日期、買方、品名、未稅、稅額、總計、發票號碼",
+  "accountant_note": "記帳事務所每期自己上平台下載，不必另外寄給他們"
+}
